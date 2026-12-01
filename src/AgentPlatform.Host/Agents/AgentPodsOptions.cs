@@ -6,7 +6,7 @@ public sealed class AgentPodsOptions
 
     // renovate: datasource=docker depName=ghcr.io/anthony-spruyt/claude-agent-read
     public const string DefaultImage =
-        "ghcr.io/anthony-spruyt/claude-agent-read:1.1.18@sha256:520862cd7a3cd8ab763f3e1a3804138cb416fbd47c404ab58cc3fd1bf29a7660";
+        "ghcr.io/anthony-spruyt/claude-agent-read:1.1.19@sha256:51ee1e6eeb5e401f34b418079e83d7c82af8e5f4158273e1df8e4da001486cf5";
 
     public string Namespace { get; set; } = "agent-platform-agents";
 
