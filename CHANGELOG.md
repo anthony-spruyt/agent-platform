@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.27.6](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.5...v1.27.6) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update container image mcr.microsoft.com/dotnet/sdk to 8c6edfb ([#375](https://github.com/anthony-spruyt/agent-platform/issues/375)) ([551590c](https://github.com/anthony-spruyt/agent-platform/commit/551590c8d6d4019d9d9307337ebdb2db2af64b8f))
+
 ## [1.27.5](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.4...v1.27.5) (2026-11-30)
 
 
