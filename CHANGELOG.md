@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.27.6](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.5...v1.27.6) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update container image mcr.microsoft.com/dotnet/sdk to 8c6edfb ([#375](https://github.com/anthony-spruyt/agent-platform/issues/375)) ([551590c](https://github.com/anthony-spruyt/agent-platform/commit/551590c8d6d4019d9d9307337ebdb2db2af64b8f))
+* **deps:** update dependency kubernetesclient to 21.0.41 ([#381](https://github.com/anthony-spruyt/agent-platform/issues/381)) ([132e19a](https://github.com/anthony-spruyt/agent-platform/commit/132e19af8a5d30e8246272dc9b336aa4e2512e90))
+
 ## [1.27.5](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.4...v1.27.5) (2026-11-30)
 
 
