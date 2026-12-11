@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.27.7](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.6...v1.27.7) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency modelcontextprotocol.aspnetcore to 2.4.1 ([#393](https://github.com/anthony-spruyt/agent-platform/issues/393)) ([079f9ef](https://github.com/anthony-spruyt/agent-platform/commit/079f9efa8ad48bd9b54dfe0766e34556758bb674))
+
 ## [1.27.6](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.5...v1.27.6) (2026-12-10)
 
 
