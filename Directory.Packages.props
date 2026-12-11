@@ -29,6 +29,6 @@
     <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.21.0" />
     <PackageVersion Include="Temporalio" Version="1.22.0" />
     <PackageVersion Include="Temporalio.Extensions.Hosting" Version="1.22.0" />
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
   </ItemGroup>
 </Project>
