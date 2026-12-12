@@ -16,7 +16,7 @@ jobs:
       DOTNET_NOLOGO: "1"
     steps:
       - name: "Harden Runner"
-        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@95bcc5eab07e05ddb785aaeddd70c7ac60b61508" # main
+        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@e377ff75cb2b77aeb1ea84961cb5d71f27c10753" # main
         with:
           allowed-endpoints: >-
             aka.ms:443
@@ -75,7 +75,7 @@ jobs:
       DOTNET_NOLOGO: "1"
     steps:
       - name: "Harden Runner"
-        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@95bcc5eab07e05ddb785aaeddd70c7ac60b61508" # main
+        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@e377ff75cb2b77aeb1ea84961cb5d71f27c10753" # main
         with:
           allowed-endpoints: >-
             aka.ms:443
