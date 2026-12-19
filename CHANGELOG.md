@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.27.8](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.7...v1.27.8) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update temporalio-dotnet to 1.23.0 ([#407](https://github.com/anthony-spruyt/agent-platform/issues/407)) ([07325bd](https://github.com/anthony-spruyt/agent-platform/commit/07325bd712a45585c0458aeb99720ca07174ec2d))
+
 ## [1.27.7](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.6...v1.27.7) (2026-12-11)
 
 
