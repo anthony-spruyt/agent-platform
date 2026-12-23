@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.27.8](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.7...v1.27.8) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** pin yamldotnet to 18.1.2 ([#416](https://github.com/anthony-spruyt/agent-platform/issues/416)) ([2146017](https://github.com/anthony-spruyt/agent-platform/commit/2146017aa685851b82687612169b2ec61c1c5bd8))
+* **deps:** update opentelemetry-dotnet monorepo to 1.22.0 ([#414](https://github.com/anthony-spruyt/agent-platform/issues/414)) ([e44052d](https://github.com/anthony-spruyt/agent-platform/commit/e44052d051c52b1206fefc4c3c569ae40da3572e))
+* **deps:** update temporalio-dotnet to 1.23.0 ([#407](https://github.com/anthony-spruyt/agent-platform/issues/407)) ([07325bd](https://github.com/anthony-spruyt/agent-platform/commit/07325bd712a45585c0458aeb99720ca07174ec2d))
+
 ## [1.27.7](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.6...v1.27.7) (2026-12-11)
 
 
