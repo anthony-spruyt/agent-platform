@@ -30,5 +30,7 @@
     <PackageVersion Include="Temporalio" Version="1.23.0" />
     <PackageVersion Include="Temporalio.Extensions.Hosting" Version="1.23.0" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <!-- Transitive pin past GHSA-r5w3-c3gf-w53h; remove once KubernetesClient and Aspire.Hosting depend on YamlDotNet 18.1.2 or newer -->
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>
