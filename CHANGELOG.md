@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.27.9](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.8...v1.27.9) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update aspire monorepo to 17.0.2 ([#421](https://github.com/anthony-spruyt/agent-platform/issues/421)) ([0d28eec](https://github.com/anthony-spruyt/agent-platform/commit/0d28eec689909ffe7e7ce1ba8236a4ab282c3d0a))
+* **deps:** update container image mcr.microsoft.com/dotnet/aspnet to b0d2fb5 ([#424](https://github.com/anthony-spruyt/agent-platform/issues/424)) ([49f7621](https://github.com/anthony-spruyt/agent-platform/commit/49f76211e0511573031f039c0332bf231d3ddce4))
+* **deps:** update dependency modelcontextprotocol.aspnetcore to 2.5.0 ([#429](https://github.com/anthony-spruyt/agent-platform/issues/429)) ([4b6eb03](https://github.com/anthony-spruyt/agent-platform/commit/4b6eb038b8bb6852a66d867d4a81c60fa3e554ac))
+* **deps:** update opentelemetry-dotnet-contrib monorepo to 1.22.0 ([#431](https://github.com/anthony-spruyt/agent-platform/issues/431)) ([6711920](https://github.com/anthony-spruyt/agent-platform/commit/6711920278d8cbfc2d171dd01aa7c21cc433c66b))
+
 ## [1.27.8](https://github.com/anthony-spruyt/agent-platform/compare/v1.27.7...v1.27.8) (2026-12-23)
 
 
